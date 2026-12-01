@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Выбор даты и времени - Барбершоп</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="header__logo" href="#">LOGO</a>
+      <nav class="nav">
+        <a class="nav__link" href="#">Услуги</a>
+        <a class="nav__link" href="#">Онлайн-запись</a>
+        <a class="nav__link" href="#">Команда</a>
+        <a class="nav__link" href="#">Отзывы</a>
+        <a class="nav__link" href="#">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="steps">
+    <ol class="steps__list">
+      <li class="steps__item steps__item--done">
+        <a class="steps__link" href="#"><span class="steps__circle">✓</span><span class="steps__label">Мастер</span></a>
+      </li>
+      <li class="steps__line steps__line--done" aria-hidden="true"></li>
+      <li class="steps__item steps__item--done">
+        <a class="steps__link" href="#"><span class="steps__circle">✓</span><span class="steps__label">Услуги</span></a>
+      </li>
+      <li class="steps__line steps__line--done" aria-hidden="true"></li>
+      <li class="steps__item steps__item--active">
+        <span class="steps__circle">3</span><span class="steps__label">Дата и время</span>
+      </li>
+      <li class="steps__line" aria-hidden="true"></li>
+      <li class="steps__item">
+        <span class="steps__circle">4</span><span class="steps__label">Контакты</span>
+      </li>
+      <li class="steps__line" aria-hidden="true"></li>
+      <li class="steps__item">
+        <span class="steps__circle">5</span><span class="steps__label">Подтверждение</span>
+      </li>
+    </ol>
+  </div>
+
+  <main class="main">
+    <div class="page-title">
+      <a class="back-link" href="#">Назад</a>
+      <h1 class="page-title__heading">Выберите дату и время</h1>
+      <p class="page-title__subtitle">Прошедшие дни и занятое время выбрать нельзя</p>
+    </div>
+
+    <form class="booking" id="booking-form" action="#">
+      <section class="calendar" aria-labelledby="calendar-title">
+        <div class="calendar__header">
+          <h2 class="calendar__month" id="calendar-title">Месяц</h2>
+          <div class="calendar__controls">
+            <button class="calendar__arrow" id="prev-month" type="button" aria-label="Предыдущий месяц">‹</button>
+            <button class="calendar__arrow" id="next-month" type="button" aria-label="Следующий месяц">›</button>
+          </div>
+        </div>
+
+        <ul class="calendar__weekdays">
+          <li class="calendar__weekday">Пн</li>
+          <li class="calendar__weekday">Вт</li>
+          <li class="calendar__weekday">Ср</li>
+          <li class="calendar__weekday">Чт</li>
+          <li class="calendar__weekday">Пт</li>
+          <li class="calendar__weekday">Сб</li>
+          <li class="calendar__weekday">Вс</li>
+        </ul>
+
+        <div class="calendar__days" id="calendar-days">
+          <!-- дни рисует script.js -->
+        </div>
+      </section>
+
+      <section class="slots" aria-labelledby="slots-title">
+        <h2 class="slots__title" id="slots-title">Доступное время</h2>
+        <div class="slots__grid" id="time-slots">
+          <!-- слоты рисует script.js -->
+        </div>
+      </section>
+
+      <div class="summary">
+        <div class="summary__info">
+          <p class="summary__caption">Ваша запись</p>
+          <p class="summary__value" id="summary-value">Выберите дату и время</p>
+        </div>
+        <button class="button" id="next-button" type="submit" disabled>Далее</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__columns">
+        <div class="footer__column">
+          <a class="footer__logo" href="#">LOGO</a>
+          <p class="footer__text">Дружелюбное описание услуг</p>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <img class="footer__icon" src="images/map-pin.svg" alt="">
+              ул. Садовая, 15, Москва
+            </li>
+            <li class="footer__item">
+              <img class="footer__icon" src="images/phone.svg" alt="">
+              <a class="footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Режим работы</h3>
+          <p class="footer__text">Пн–Пт: 9:00 – 21:00</p>
+          <p class="footer__text">Сб–Вс: 10:00 – 19:00</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026. Все права защищены.</p>
+        <a class="footer__link footer__link--small" href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
